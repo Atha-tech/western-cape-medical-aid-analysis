@@ -1,0 +1,22 @@
+People Count = COUNTROWS(People)
+
+With Medical Aid = CALCULATE([People Count], People[hlt_medi] = "Yes") + 0
+
+Medical Aid Rate = DIVIDE([With Medical Aid], [People Count])
+
+Cover (weighted) =
+DIVIDE(
+    CALCULATE(SUM(People[pweight]), People[hlt_medi] = "Yes"),
+    SUM(People[pweight])
+)
+
+Share Employed =
+DIVIDE(CALCULATE([People Count], People[employ_Status2] = "Employed"), [People Count])
+
+Bar Colour =
+IF(
+    SELECTEDVALUE(People[income_quintile]) = "Q5"
+        || SELECTEDVALUE(People[educ_group]) = "Post-secondary",
+    "#1F4E79",
+    "#BFC5CC"
+)
