@@ -2,7 +2,7 @@
 
 Which young adults have medical aid, and how does cover differ by income, education and employment?
 
-![Report overview](overview.png)
+![Report overview](Overview.png)
 
 ## Data
 - Source: Statistics South Africa, General Household Survey, via DataFirst ([2021](https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/905), [2022](https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/945))
